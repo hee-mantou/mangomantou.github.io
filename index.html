@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>芒果馒头酱的博客</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo"><a href="index.html">芒果馒头酱的博客</a></h1>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html" class="active">首页</a></li>
+                    <li><a href="#">关于</a></li>
+                    <li><a href="#">归档</a></li>
+                    <li><a href="#">留言</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container main-content">
+        <main class="content">
+            <article class="post">
+                <h2 class="post-title"><a href="first-post.html">第一篇博客文章</a>
+                <div class="post-meta">
+                    <span><i class="far fa-calendar-alt"></i> 2023-10-27</span>
+                    <span><i class="far fa-folder"></i> 随笔</span>
+                </div>
+                <div class="post-excerpt">
+                    <p>这是我的第一篇博客文章。欢迎来到我的个人博客！在这里，我将分享我的学习笔记、生活日常以及一些有趣的想法。希望你能喜欢这里的内容...</p>
+                </div>
+                <a href="first-post.html" class="read-more">阅读全文 <i class="fas fa-angle-double-right"></i></a>
+            </article>
+
+            <article class="post">
+                <h2 class="post-title"><a href="#">前端学习路线图分享</a></h2>
+                <div class="post-meta">
+                    <span><i class="far fa-calendar-alt"></i> 2023-10-25</span>
+                    <span><i class="far fa-folder"></i> 编程技术</span>
+                </div>
+                <div class="post-excerpt">
+                    <p>前端技术日新月异，如何在这个快速发展的领域中保持竞争力？本文整理了一份详细的前端学习路线图，从基础的HTML/CSS/JS到流行的框架Vue/React，希望能给你一些启发...</p>
+                </div>
+                <a href="post.html" class="read-more">阅读全文 <i class="fas fa-angle-double-right"></i></a>
+            </article>
+
+            <!-- Pagination -->
+            <div class="pagination">
+                <span class="page-number current">1</span>
+                <a class="page-number" href="#">2</a>
+                <a class="page-number" href="#">3</a>
+                <a class="next" href="#">下一页 <i class="fas fa-angle-right"></i></a>
+            </div>
+        </main>
+
+        <aside class="sidebar">
+            <div class="widget about-me">
+                <img src="avatar.jpg" alt="Avatar" class="avatar">
+                <h3 class="author-name">芒果馒头酱</h3>
+                <p class="bio">热爱编程，热爱生活。前端开发工程师，持续学习者。</p>
+                <div class="social-links">
+                    <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" title="Weibo"><i class="fab fa-weibo"></i></a>
+                </div>
+            </div>
+
+            <div class="widget categories">
+                <h3 class="widget-title">分类</h3>
+                <ul>
+                    <li><a href="#">随笔 <span>(5)</span></a></li>
+                    <li><a href="#">编程技术 <span>(12)</span></a></li>
+                    <li><a href="#">生活记录 <span>(3)</span></a></li>
+                    <li><a href="#">读书笔记 <span>(8)</span></a></li>
+                </ul>
+            </div>
+
+            <div class="widget tags">
+                <h3 class="widget-title">标签</h3>
+                <div class="tag-cloud">
+                    <a href="#">HTML</a>
+                    <a href="#">CSS</a>
+                    <a href="#">JavaScript</a>
+                    <a href="#">Vue.js</a>
+                    <a href="#">React</a>
+                    <a href="#">Node.js</a>
+                    <a href="#">前端</a>
+                    <a href="#">设计模式</a>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 芒果馒头酱的博客. All Rights Reserved.</p>
+            <p>Powered by HTML5 & CSS3</p>
+        </div>
+    </footer>
+</body>
+</html>
